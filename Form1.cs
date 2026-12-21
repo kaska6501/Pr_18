@@ -61,7 +61,7 @@ namespace Pr_18
             {
                 MessageBox.Show("Вы ввели неправильные данные!", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 textBox1.Clear();
-                //textBox3.Clear();
+                textBox3.Clear();
             }
             catch (DivideByZeroException)
             {
